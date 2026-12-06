@@ -11,7 +11,7 @@
 🤖 **MCP Compatible** — Works with Claude Desktop, Cursor, Windsurf, and any [Model Context Protocol](https://modelcontextprotocol.io) client.
 
 [![npm version](https://img.shields.io/npm/v/suppr-mcp)](https://www.npmjs.com/package/suppr-mcp)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 
 ## Install
 
